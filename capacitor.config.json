@@ -1,9 +1,0 @@
-{
-  "appId": "com.ficcionyfantasia.puntoexacto",
-  "appName": "Punto Exacto",
-  "webDir": "www",
-  "backgroundColor": "#000000",
-  "android": {
-    "allowMixedContent": false
-  }
-}
